@@ -56,7 +56,7 @@ if(typeof document!=='undefined')(()=>{
   $('stage-focus').textContent=stage.short;
   $('stage-details').replaceChildren(...[['Что смотрим',stage.parameters],['Кто участвует',stage.team],['Доказательства',stage.evidence],['Документ',stage.document],['Когда не идём дальше',stage.gate]].flatMap(([a,b])=>[el('dt',a),el('dd',b)]));
   if(stage.id==='science'){
-   const d=el('dd'),a=el('a','Перейти в отдельный НутриПротокол');a.href='https://omoeducation.online/sfpp/nutriprotocol/#stages';a.rel='noreferrer';const b=el('a','Как устроен доклинический этап');b.href='https://omoeducation.online/sfpp/nutriprotocol/#stages';b.rel='noreferrer';d.append(a,el('br'),b);$('stage-details').append(el('dt','Связанный ресурс'),d);
+   const d=el('dd'),a=el('a','Перейти в отдельный НутриПротокол');a.href='https://xn--o1aaem.com/nutriprotocol/#stages';a.rel='noreferrer';const b=el('a','Как устроен доклинический этап');b.href='https://xn--o1aaem.com/nutriprotocol/#stages';b.rel='noreferrer';d.append(a,el('br'),b);$('stage-details').append(el('dt','Связанный ресурс'),d);
   }
   $('prev').disabled=selected===0;$('next').disabled=selected===steps.length-1;$('go-cert').textContent=stage.id==='board'?'Бланк решения совета':'Бланк этого этапа';
   renderDiploma(steps);
