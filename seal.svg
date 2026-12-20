@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="sealTitle sealDesc">
+  <title id="sealTitle">Образец знака добровольной верификации НеПростоЕда</title>
+  <desc id="sealDesc">Круглая печать с надписью «Образец · Добровольная верификация». Не является государственным знаком соответствия.</desc>
+  <defs>
+    <path id="sealArcTop" d="M42,118 A78,78 0 0,1 198,118"/>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="#0E2F23"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#B5945B" stroke-width="2.2"/>
+  <circle cx="120" cy="120" r="101" fill="none" stroke="#B5945B" stroke-width="0.7" opacity=".7"/>
+  <circle cx="120" cy="112" r="68" fill="#12382A" stroke="#B5945B" stroke-width="1.2"/>
+  <text fill="#E8D7B0" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">
+    <textPath href="#sealArcTop" startOffset="50%" text-anchor="middle">НЕПРОСТОЕДА</textPath>
+  </text>
+  <circle cx="120" cy="108" r="40" fill="none" stroke="#B5945B" stroke-width="1.1"/>
+  <text x="120" y="104" text-anchor="middle" fill="#F8F6F0" font-family="Literata, Georgia, serif" font-size="28" font-weight="600">НПЕ</text>
+  <text x="120" y="124" text-anchor="middle" fill="#B5945B" font-family="Manrope, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">EAN · GTIN</text>
+  <rect x="28" y="168" width="184" height="36" rx="4" fill="#B5945B"/>
+  <text x="120" y="183" text-anchor="middle" fill="#0E2F23" font-family="Manrope, Arial, sans-serif" font-size="9.2" font-weight="800" letter-spacing="0.8">ОБРАЗЕЦ</text>
+  <text x="120" y="196" text-anchor="middle" fill="#0E2F23" font-family="Manrope, Arial, sans-serif" font-size="8.4" font-weight="800" letter-spacing="0.4">ДОБРОВОЛЬНАЯ ВЕРИФИКАЦИЯ</text>
+</svg>
