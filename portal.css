@@ -102,7 +102,7 @@ button { cursor: pointer; }
   display: block;
   margin-top: 0.22rem;
   color: var(--gold-bright);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -133,8 +133,8 @@ button { cursor: pointer; }
 
 
 .kicker {
-  color: #8a6a32;
-  font-size: 0.74rem;
+  color: #7A5E2E;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -391,7 +391,7 @@ button { cursor: pointer; }
 
 .nutrients dt {
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   font-weight: 700;
@@ -631,4 +631,10 @@ p.legal { display: block; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .button, .eco a { transition: none; }
+}
+/* === TRACK A: WCAG AA, TYPOGRAPHY, TAP TARGETS === */
+.mast nav a{min-height:44px;display:inline-flex;align-items:center;padding:4px 2px}
+details summary{min-height:44px;display:flex;align-items:center}
+@media(max-width:760px){
+  .site-footer a{display:inline-flex;align-items:center;min-height:44px;padding:6px 4px}
 }
