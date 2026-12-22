@@ -638,3 +638,18 @@ details summary{min-height:44px;display:flex;align-items:center}
 @media(max-width:760px){
   .site-footer a{display:inline-flex;align-items:center;min-height:44px;padding:6px 4px}
 }
+
+/* Спокойный подвал: три строки мелким шрифтом */
+.site-footer .footer-top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 0.8rem 1.6rem; margin-bottom: 1rem; }
+.site-footer .footer-name { margin: 0; font-size: 1.25rem; font-weight: 700; color: #f8f3e8; }
+.site-footer .footer-sub { margin: 0.15rem 0 0; font-size: 0.875rem; color: #d3c7ae; }
+.site-footer .footer-notes { display: grid; gap: 0.25rem; padding-top: 0.85rem; border-top: 1px solid #b5945b4d; font-size: 0.8125rem; line-height: 1.55; color: #e3d7bd; }
+.site-footer .footer-notes p { margin: 0; }
+.site-footer .footer-notes a { color: var(--gold-bright); text-underline-offset: 2px; }
+.privacy-page { max-width: 760px; padding: 3rem 0 4rem; }
+.privacy-page h1 { margin: 0.3rem 0 1.1rem; }
+.privacy-page h2 { font-size: 1.2rem; margin: 1.6rem 0 0.5rem; }
+.privacy-page p { margin: 0 0 0.8rem; line-height: 1.65; }
+.privacy-page .back { display: inline-flex; align-items: center; min-height: 44px; }
+.privacy-page { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+@media (max-width: 480px) { .privacy-page h1 { font-size: 2rem; line-height: 1.15; } }
