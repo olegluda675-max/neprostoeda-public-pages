@@ -653,3 +653,45 @@ details summary{min-height:44px;display:flex;align-items:center}
 .privacy-page .back { display: inline-flex; align-items: center; min-height: 44px; }
 .privacy-page { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
 @media (max-width: 480px) { .privacy-page h1 { font-size: 2rem; line-height: 1.15; } }
+
+.site-footer a.om-mark {
+  display: block;
+  width: 100%;
+  max-width: 392px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  line-height: 0;
+  background: #11141a;
+  overflow: hidden;
+}
+.site-footer .om-mark img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.site-footer .om-mark:hover,
+.site-footer .om-mark:focus {
+  outline: 2px solid #d59863;
+  outline-offset: 4px;
+}
+
+.site-footer .footer-notes { grid-template-columns: minmax(0,1fr); }
+.site-footer .footer-notes .om-mark { margin-top: 1rem; }
+@media (min-width: 900px) {
+  .site-footer .footer-notes {
+    grid-template-columns: minmax(0,1fr) minmax(310px,34%);
+    column-gap: 2rem;
+    align-content: center;
+  }
+  .site-footer .footer-notes .om-mark {
+    grid-area: 1 / 2 / 4 / 3;
+    place-self: center end;
+    margin-top: 0;
+  }
+  .site-footer .footer-notes p { grid-column: 1; }
+}
