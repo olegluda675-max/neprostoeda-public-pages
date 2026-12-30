@@ -1,0 +1,70 @@
+/* ny2027-greeting — новогоднее поздравление до 7 января 2027 включительно. Самодостаточный файл, удаляется вместе с ny2027-greeting.js */
+.ny2027-lock,.ny2027-lock body{overflow:hidden!important}
+.ny2027{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;overflow:hidden;opacity:1;transition:opacity .55s ease;font-family:"Source Sans 3","Source Sans Pro",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;background:radial-gradient(120% 90% at 50% 0%,#0f4a3c 0%,#0a2f27 38%,#061d18 72%,#03110e 100%);color:#f6efe0}
+.ny2027 *,.ny2027 *::before,.ny2027 *::after{box-sizing:border-box}
+.ny2027-out{opacity:0;pointer-events:none}
+.ny2027-bg{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.ny2027-aurora{position:absolute;left:-20%;top:-30%;width:140%;height:80%;background:radial-gradient(45% 55% at 30% 60%,rgba(46,196,150,.28),transparent 70%),radial-gradient(40% 50% at 72% 40%,rgba(212,176,106,.22),transparent 70%);filter:blur(18px);animation:ny2027-aurora 9s ease-in-out infinite alternate}
+.ny2027-glow{position:absolute;border-radius:50%;filter:blur(40px);pointer-events:none}
+.ny2027-glow-a{width:46vmin;height:46vmin;left:-10vmin;bottom:-12vmin;background:radial-gradient(circle,rgba(24,160,120,.38),transparent 68%)}
+.ny2027-glow-b{width:40vmin;height:40vmin;right:-8vmin;top:-10vmin;background:radial-gradient(circle,rgba(226,190,116,.30),transparent 68%)}
+.ny2027-rays{position:absolute;left:50%;top:50%;width:160vmax;height:160vmax;margin:-80vmax 0 0 -80vmax;background:repeating-conic-gradient(from 0deg,rgba(240,217,160,.055) 0deg 6deg,transparent 6deg 18deg);-webkit-mask-image:radial-gradient(circle,rgba(0,0,0,.9) 0%,transparent 62%);mask-image:radial-gradient(circle,rgba(0,0,0,.9) 0%,transparent 62%);animation:ny2027-spin 80s linear infinite}
+.ny2027-flakes{position:absolute;inset:0}
+.ny2027-flake{position:absolute;top:-6%;border-radius:50%;background:radial-gradient(circle,#fff 0%,rgba(255,255,255,.75) 45%,rgba(255,255,255,0) 72%);animation-name:ny2027-fall;animation-timing-function:linear;animation-iteration-count:infinite}
+.ny2027-bokeh{width:auto;height:auto;background:radial-gradient(circle,rgba(255,236,190,.55) 0%,rgba(240,210,140,.22) 40%,rgba(240,210,140,0) 70%);filter:blur(1.5px)}
+.ny2027-stage{position:relative;perspective:1500px;perspective-origin:50% 42%;width:min(720px,100%);display:flex;justify-content:center}
+.ny2027-card{position:relative;width:100%;padding:54px 56px 46px;border-radius:28px;text-align:center;transform-style:preserve-3d;background:linear-gradient(155deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.06) 42%,rgba(9,48,39,.55) 100%),linear-gradient(180deg,rgba(12,58,47,.78),rgba(5,30,25,.86));border:1px solid rgba(236,208,146,.62);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);box-shadow:0 2px 0 rgba(255,244,214,.35) inset,0 -3px 0 rgba(120,88,34,.45) inset,0 0 0 7px rgba(212,176,106,.08),0 0 0 8px rgba(236,208,146,.22),0 30px 60px -18px rgba(0,0,0,.65),0 60px 120px -30px rgba(0,0,0,.55),0 0 90px rgba(212,176,106,.18),0 0 140px rgba(32,170,130,.16);animation:ny2027-in 1.05s cubic-bezier(.2,.8,.2,1) both,ny2027-float 6s ease-in-out 1.05s infinite}
+.ny2027-card::before{content:"";position:absolute;inset:12px;border-radius:20px;border:1px solid rgba(236,208,146,.28);pointer-events:none}
+.ny2027-card::after{content:"";position:absolute;inset:0;border-radius:28px;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.16) 46%,rgba(255,244,214,.08) 52%,transparent 66%);background-size:260% 100%;animation:ny2027-sheen 4.2s ease-in-out .6s infinite;mix-blend-mode:screen}
+.ny2027-emblem{position:relative;width:104px;height:104px;margin:0 auto 18px;transform:translateZ(60px);filter:drop-shadow(0 10px 18px rgba(0,0,0,.45)) drop-shadow(0 0 18px rgba(240,210,140,.35))}
+.ny2027-emblem svg{display:block;width:100%;height:100%}
+.ny2027-emblem .ny2027-spin-slow{transform-origin:60px 60px;animation:ny2027-spin 36s linear infinite}
+.ny2027-kicker{position:relative;margin:0 0 12px;transform:translateZ(40px);font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:#e6c98a;font-weight:600}
+.ny2027-title{position:relative;margin:0;transform:translateZ(70px);font-family:"Source Serif 4","Literata",Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(30px,5.2vw,54px);line-height:1.12;letter-spacing:.005em;background:linear-gradient(180deg,#fff8e6 0%,#f3dda6 42%,#d4ae62 78%,#f6e4b4 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 0 rgba(90,62,18,.55)) drop-shadow(0 8px 18px rgba(0,0,0,.45))}
+.ny2027-sub{position:relative;margin:20px auto 0;max-width:520px;transform:translateZ(45px);font-size:clamp(16px,2vw,20px);line-height:1.5;color:#eef3ea}
+.ny2027-rule{position:relative;width:120px;height:1px;margin:24px auto 16px;transform:translateZ(35px);background:linear-gradient(90deg,transparent,#e6c98a,transparent)}
+.ny2027-sign{position:relative;margin:0;transform:translateZ(35px);font-family:"Source Serif 4","Literata",Georgia,serif;font-size:clamp(16px,1.8vw,19px);letter-spacing:.04em;color:#f0dcae}
+.ny2027-progress{position:relative;height:3px;margin:28px auto 0;width:min(260px,70%);border-radius:3px;overflow:hidden;background:rgba(255,255,255,.12);transform:translateZ(30px)}
+.ny2027-progress span{display:block;height:100%;width:100%;transform-origin:left center;border-radius:3px;background:linear-gradient(90deg,#b8904a,#f6e4b4,#e6c98a);box-shadow:0 0 10px rgba(246,228,180,.7);animation:ny2027-progress 4s linear both}
+.ny2027-close{position:absolute;top:18px;right:18px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(236,208,146,.5);background:rgba(6,29,24,.55);color:#f3dda6;font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;transition:background .2s,border-color .2s}
+.ny2027-close:hover,.ny2027-close:focus-visible{background:rgba(212,176,106,.22);border-color:#f3dda6;outline:none}
+.ny2027-skip{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);border:0;background:transparent;color:rgba(246,239,224,.78);font:inherit;font-size:14px;letter-spacing:.06em;cursor:pointer;padding:8px 14px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(230,201,138,.5)}
+.ny2027-skip:hover,.ny2027-skip:focus-visible{color:#fff8e6;outline:none}
+.ny2027-corner{position:absolute;width:54px;height:54px;pointer-events:none;opacity:.85;transform:translateZ(20px)}
+.ny2027-corner svg{width:100%;height:100%;display:block}
+.ny2027-c-tl{top:22px;left:22px}
+.ny2027-c-tr{top:22px;right:22px;transform:translateZ(20px) scaleX(-1)}
+.ny2027-c-bl{bottom:22px;left:22px;transform:translateZ(20px) scaleY(-1)}
+.ny2027-c-br{bottom:22px;right:22px;transform:translateZ(20px) scale(-1)}
+@keyframes ny2027-in{0%{opacity:0;transform:rotateX(22deg) rotateY(-14deg) translateZ(-260px) translateY(50px) scale(.9)}60%{opacity:1}100%{opacity:1;transform:rotateX(5deg) rotateY(-3deg) translateZ(0) translateY(0) scale(1)}}
+@keyframes ny2027-float{0%,100%{transform:rotateX(5deg) rotateY(-3deg) translateY(0)}50%{transform:rotateX(3deg) rotateY(3deg) translateY(-8px)}}
+@keyframes ny2027-sheen{0%{background-position:140% 0}55%,100%{background-position:-60% 0}}
+@keyframes ny2027-progress{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@keyframes ny2027-fall{0%{transform:translate3d(0,-6vh,0)}100%{transform:translate3d(var(--ny-drift,12px),108vh,0)}}
+@keyframes ny2027-spin{to{transform:rotate(360deg)}}
+@keyframes ny2027-aurora{from{transform:translate3d(-3%,0,0) scale(1)}to{transform:translate3d(3%,2%,0) scale(1.06)}}
+@media (max-width:600px){
+ .ny2027{padding:16px 14px 64px}
+ .ny2027-card{padding:40px 22px 34px;border-radius:24px}
+ .ny2027-card::before{inset:9px;border-radius:17px}
+ .ny2027-emblem{width:84px;height:84px;margin-bottom:14px}
+ .ny2027-kicker{font-size:11px;letter-spacing:.28em}
+ .ny2027-sub{margin-top:16px}
+ .ny2027-rule{margin:18px auto 12px}
+ .ny2027-progress{margin-top:22px}
+ .ny2027-corner{width:38px;height:38px}
+ .ny2027-c-tl,.ny2027-c-tr{top:16px}.ny2027-c-bl,.ny2027-c-br{bottom:16px}
+ .ny2027-c-tl,.ny2027-c-bl{left:16px}.ny2027-c-tr,.ny2027-c-br{right:16px}
+ .ny2027-close{top:12px;right:12px}
+}
+@media (max-height:520px) and (orientation:landscape){
+ .ny2027-card{padding:26px 40px 24px}
+ .ny2027-emblem{width:64px;height:64px;margin-bottom:8px}
+ .ny2027-sub{margin-top:10px}
+ .ny2027-rule{margin:12px auto 8px}
+ .ny2027-progress{margin-top:14px}
+}
+@media (prefers-reduced-motion:reduce){
+ .ny2027-card,.ny2027-aurora,.ny2027-rays,.ny2027-flake,.ny2027-emblem .ny2027-spin-slow,.ny2027-card::after{animation:none}
+ .ny2027-card{transform:none}
+}
