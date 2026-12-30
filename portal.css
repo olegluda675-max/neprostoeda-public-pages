@@ -695,3 +695,13 @@ details summary{min-height:44px;display:flex;align-items:center}
   }
   .site-footer .footer-notes p { grid-column: 1; }
 }
+
+/* Compact ownership notice */
+.site-footer .footer-notes > p:first-child,
+.site-footer .footer-notes > p:first-child strong{font-size:max(12px,.75rem);font-weight:400;line-height:1.5;letter-spacing:normal;text-transform:none;overflow-wrap:anywhere}
+.site-footer a.om-mark{width:min(100%,180px);max-width:180px}
+.site-footer .footer-notes a.om-mark{margin-top:.5rem}
+@media (min-width:900px){
+  .site-footer .footer-notes{grid-template-columns:minmax(0,1fr) 180px}
+  .site-footer .footer-notes a.om-mark{margin-top:0}
+}
